@@ -1,7 +1,6 @@
-/* ---- Page / canvas ---- */
 .poster {
-  background-color: #3b2a20;        /* dark brown background */
-  color: #f5e6d3;                   /* warm cream text */
+  background-color: #1f2730;
+  color: #f3f1ea;
   min-height: 100vh;
   box-sizing: border-box;
   padding: 32px;
@@ -12,20 +11,46 @@
   text-align: center;
   font-size: 48px;
   margin: 0 0 24px;
-  color: #f5e6d3;
+  color: #f3f1ea;
 }
 
-/* ---- Three even columns ---- */
+.intro {
+  background-color: #2b3540;
+  border: 2px solid #3c4855;
+  border-radius: 12px;
+  padding: 16px 24px;
+  margin: 0 auto 24px;
+  max-width: 700px;
+  text-align: center;
+}
+
+.quote {
+  margin: 16px 0 0;
+  padding: 12px 18px;
+  border-left: 4px solid #d9a441;
+  background-color: #242e38;
+  font-style: italic;
+  text-align: left;
+}
+
+.quote cite {
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+  font-style: normal;
+  color: #e8c779;
+}
+
 .columns {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);   /* 3 equal-width columns */
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   align-items: stretch;
 }
 
 .column {
-  background-color: #4d3829;        /* slightly lighter brown panel */
-  border: 2px solid #6b4f3a;
+  background-color: #2b3540;
+  border: 2px solid #3c4855;
   border-radius: 12px;
   padding: 20px 24px;
 }
@@ -35,11 +60,10 @@
   font-size: 28px;
   margin: 0 0 16px;
   padding-bottom: 8px;
-  border-bottom: 2px solid #d4a574;
-  color: #e9c9a0;
+  border-bottom: 2px solid #d9a441;
+  color: #e8c779;
 }
 
-/* ---- Speech bubble ---- */
 .bubble {
   background-color: #f5e6d3;
   color: #3b2a20;
@@ -48,10 +72,34 @@
   padding: 16px 20px;
   position: relative;
   max-width: 500px;
+  margin-bottom: 12px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-/* Stack columns on narrow screens */
+.bubble-1 {
+  background-color: #d9a441;
+  color: #2a2014;
+  border-color: #a87c25;
+}
+
+.bubble-2 {
+  background-color: #3a7d7b;
+  color: #f3f1ea;
+  border-color: #2a5c5a;
+}
+
+.bubble-3 {
+  background-color: #b5677d;
+  color: #f3f1ea;
+  border-color: #8c4a5e;
+}
+
+.bubble-4 {
+  background-color: #5b6b8c;
+  color: #f3f1ea;
+  border-color: #3f4d68;
+}
+
 @media (max-width: 800px) {
   .columns {
     grid-template-columns: 1fr;
