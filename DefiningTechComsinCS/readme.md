@@ -15,7 +15,6 @@ Course Learning Outcomes
 - Developing skill in expressing oneself orally or in writing.
 - Developing skills, competencies, and points of view needed by professionals in the field most closely related to this course.
 
-
 # Assignment Requirements
 To complete this assignment, you should:
 
